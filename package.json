@@ -1,0 +1,57 @@
+{
+  "name": "@fitechco/sdk",
+  "version": "0.1.0",
+  "description": "Open-source TypeScript SDK for the FI Tech computer-vision platform.",
+  "license": "Apache-2.0",
+  "author": "FI Tech Co. <developers@fitechco.com>",
+  "homepage": "https://github.com/fitechco/fitechco-integration-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fitechco/fitechco-integration-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fitechco/fitechco-integration-sdk/issues"
+  },
+  "keywords": [
+    "fitech",
+    "computer-vision",
+    "ppe",
+    "intrusion-detection",
+    "fall-detection",
+    "saudi",
+    "industrial-safety",
+    "sdk"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
